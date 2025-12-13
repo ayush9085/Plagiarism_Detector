@@ -1,4 +1,3 @@
-// intro.c  (macOS / VS Code)
 #include <stdio.h>
 #include <stdlib.h>
 

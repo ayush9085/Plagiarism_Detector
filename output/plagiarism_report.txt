@@ -1,11 +1,11 @@
 Plagiarism Report
-Generated: 2025-11-22 09:11:41
+Generated: 2025-11-27 20:45:00
 ============================================================
 
-Method   : Cosine
+Method   : Jaccard
 File 1   : data/essayA.txt
 File 2   : data/essayB.txt
-Similarity: 38.60%
+Similarity: 22.22%
 ------------------------------------------------------------
 
 End of Report

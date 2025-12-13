@@ -1,6 +1,3 @@
-// src/main.c
-// Patched main: lists files from data/ and lets user pick by number
-// Compile: gcc src/*.c -o plag_detector -Wall
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -19,9 +16,7 @@
 #define MAX_PATH  512
 #define DATA_DIR  "data/"
 
-/* Developer: screenshot local path (uploaded) */
- // /mnt/data/Screenshot 2025-11-22 at 8.23.05 AM.png
-
+ 
 /* Helper: flush stdin until newline */
 static void flush_stdin(void) {
     int ch;
